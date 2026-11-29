@@ -194,6 +194,36 @@ export const birthday = {
     unlockLabel: "1 December 2026",
     unlockedTitle: "It’s time. Come find me",
     unlockedMessage: "Your real gift is ready, and it’s waiting for you. Go find your son!",
+
+    /** The real gift revealed when the chest opens. */
+    gift: {
+      /** e.g. "Titan Raga Viva". Leave "" to show the generic title. */
+      name: "Titan Karishma",
+      edition: "Champagne Gold",
+      description: "Timeless golden finish, made for traditional sarees and family occasions.",
+      /** Product photos (transparent cut-outs). Leave "" to use the illustrated watch. */
+      image: "/images/gift/titan-karishma-2598ym01.webp",
+      imageFront: "/images/gift/titan-karishma-2598ym01-front.webp",
+      /** Shown as elegant cards (model 2598YM01). Leave [] to hide the section. */
+      specs: [
+        { label: "Collection", value: "Titan Karishma" },
+        { label: "Dial", value: "Sunray champagne" },
+        { label: "Details", value: "Crystal-studded indices" },
+        { label: "Case", value: "Round, gold-tone, 25 mm" },
+        { label: "Strap", value: "Golden stainless-steel links" },
+        { label: "Clasp", value: "3-piece sliding clasp" },
+        { label: "Glass", value: "Mineral crystal" },
+        { label: "Water resistance", value: "3 ATM (splash-proof)" },
+      ] as { label: string; value: string }[],
+      tagline: "Made to be worn by the most wonderful mom ❤️",
+      clues: [
+        "Go to the place where your day ends and your dreams begin…",
+        "Now look beneath where you rest your head every night… 🛏️",
+      ],
+      location: "In your room, under your pillow.",
+      foundTitle: "Happy Birthday, Mom.",
+      foundMessage: "Time to wear it! ❤️",
+    },
   },
 
   lanternMessage: "No matter how big I grow, I'll always be your little one.",

@@ -363,3 +363,13 @@ body {
     opacity: 0.95;
   }
 }
+
+@keyframes watch-sheen {
+  0%,
+  55% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(420px);
+  }
+}

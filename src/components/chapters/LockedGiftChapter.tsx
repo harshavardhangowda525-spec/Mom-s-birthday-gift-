@@ -8,6 +8,7 @@ import Confetti from "@/components/fx/Confetti";
 import { useStory } from "@/components/StoryProvider";
 import { birthday } from "@/config/birthday";
 import { getMusic } from "@/lib/audio";
+import WatchReveal from "@/components/gift/WatchReveal";
 
 const TEASES = ["Not yet! 😄", "Patience, Mom…", "No peeking!", "Almost there…", "It’s worth the wait ✨", "Nice try 😉"];
 
@@ -182,14 +183,12 @@ export default function LockedGiftChapter() {
   const openIt = () => {
     setOpened(true);
     getMusic().chime();
-    setTimeout(() => {
-      setReveal(true);
-      getMusic().playBirthdayTune();
-    }, 2900);
+    setTimeout(() => setReveal(true), 3000);
   };
 
   return (
     <section className="scene vignette" aria-label="A gift on its way">
+      <AnimatePresence>{reveal && <WatchReveal onContinue={next} />}</AnimatePresence>
       <div className="absolute inset-0 bg-[radial-gradient(110%_80%_at_50%_45%,#4a2846_0%,#24122a_50%,#0c060e_100%)]" />
       <div
         className="pointer-events-none absolute left-1/2 top-0 h-[70%] w-[140%] max-w-[900px] -translate-x-1/2"
